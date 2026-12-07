@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="DRIUK HUB — comunidad, entrenamiento y servidores comunitarios de Counter-Strike 2.">
+  <title>DRIUK HUB — CS2 Community</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="DRIUK HUB inicio"><span class="brand-mark">D</span><span>DRIUK<span class="red">HUB</span><small>CS2 COMMUNITY</small></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a class="nav-link active" href="#home">Inicio</a>
+      <a class="nav-link" href="#servers">Servidores</a>
+      <a class="nav-link" href="#modes">Modos</a>
+      <a class="nav-link" href="#lobbies">Partidas privadas</a>
+      <a class="nav-link" href="#rewards">Recompensas</a>
+      <a class="nav-link" href="#leaderboard">Ranking</a>
+    </nav>
+    <div class="top-actions">
+      <button class="btn btn-ghost" id="steamLogin"><span class="steam-icon">S</span> Iniciar sesión</button>
+      <a class="avatar" href="#profile" title="Perfil">?</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> TU CENTRO DE ENTRENAMIENTO DE CS2</div>
+        <h1>ENTRENA.<br><span class="outline">COMPITE.</span><br>DOMINA.</h1>
+        <p>Encuentra servidores comunitarios, mejora tu aim y juega con tu equipo. Todo desde un mismo sitio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#servers">EXPLORAR SERVIDORES <span>↗</span></a>
+          <a class="btn btn-ghost" href="#modes">VER MODOS</a>
+        </div>
+        <div class="hero-note"><span class="live-dot"></span> Plataforma en fase de lanzamiento <span class="note-sep">•</span> Europa</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-grid"></div>
+        <div class="hero-ring"></div>
+        <div class="hero-emblem">D<span>H</span></div>
+        <div class="hero-tag tag-one">AIM TRAINING</div>
+        <div class="hero-tag tag-two">CS2 COMMUNITY</div>
+        <div class="hero-bottom"><b>01</b><span>BUILT FOR THE GRIND</span></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div class="stat"><strong>—</strong><span>JUGADORES ONLINE</span></div>
+      <div class="stat"><strong>—</strong><span>SERVIDORES ACTIVOS</span></div>
+      <div class="stat"><strong>—</strong><span>PARTIDAS JUGADAS</span></div>
+      <div class="stat"><strong>EU</strong><span>REGIÓN INICIAL</span></div>
+      <p class="demo-label">Los contadores reales aparecerán al conectar el backend.</p>
+    </section>
+
+    <section class="section-wrap section" id="servers">
+      <div class="section-heading">
+        <div><div class="eyebrow">ENCUENTRA TU PARTIDA</div><h2>SERVIDORES <span class="red">DESTACADOS</span></h2></div>
+        <span class="section-index">01 / SERVERS</span>
+      </div>
+      <div class="server-toolbar">
+        <div class="filter-pills" id="serverFilters">
+          <button class="filter active" data-filter="all">Todos</button>
+          <button class="filter" data-filter="Aim">Aim</button>
+          <button class="filter" data-filter="Retake">Retake</button>
+          <button class="filter" data-filter="Movement">Movement</button>
+          <button class="filter" data-filter="Fun">Fun</button>
+        </div>
+        <label class="search"><span>⌕</span><input id="serverSearch" placeholder="Buscar servidor..." aria-label="Buscar servidor"></label>
+      </div>
+      <div class="server-list" id="serverList">
+        <article class="server-row" data-category="Aim" data-name="EU Deathmatch HS">
+          <div class="server-map map-red">DUST II</div><div class="server-info"><b>EU • Deathmatch HS</b><span>Headshot only · Rifles · FFA</span></div>
+          <div class="server-region"><i></i> Europa</div><div class="server-players"><b>— / 24</b><span>Jugadores</span></div><div class="server-ping">— <small>ms</small></div>
+          <button class="btn btn-small connect" data-ip="">CONECTAR ↗</button>
+        </article>
+        <article class="server-row" data-category="Retake" data-name="EU Retakes Classic">
+          <div class="server-map map-blue">MIRAGE</div><div class="server-info"><b>EU • Retakes Classic</b><span>5v5 · Bombsite retakes · Competitivo</span></div>
+          <div class="server-region"><i></i> Europa</div><div class="server-players"><b>— / 20</b><span>Jugadores</span></div><div class="server-ping">— <small>ms</small></div>
+          <button class="btn btn-small connect" data-ip="">CONECTAR ↗</button>
+        </article>
+        <article class="server-row" data-category="Aim" data-name="EU AWP Arena">
+          <div class="server-map map-purple">AWP</div><div class="server-info"><b>EU • AWP Arena</b><span>Flicks · Noscopes · Duelo rápido</span></div>
+          <div class="server-region"><i></i> Europa</div><div class="server-players"><b>— / 16</b><span>Jugadores</span></div><div class="server-ping">— <small>ms</small></div>
+          <button class="btn btn-small connect" data-ip="">CONECTAR ↗</button>
+        </article>
+        <article class="server-row" data-category="Movement" data-name="EU Surf Beginner">
+          <div class="server-map map-green">SURF</div><div class="server-info"><b>EU • Surf Beginner</b><span>Movement · Récords · Progresión</span></div>
+          <div class="server-region"><i></i> Europa</div><div class="server-players"><b>— / 24</b><span>Jugadores</span></div><div class="server-ping">— <small>ms</small></div>
+          <button class="btn btn-small connect" data-ip="">CONECTAR ↗</button>
+        </article>
+      </div>
+      <p class="hint">Vista de demostración: no hay servidores conectados todavía. Las IP, jugadores, mapas y latencias se mostrarán cuando se configure el sistema de consulta.</p>
+    </section>
+
+    <section class="section-wrap section" id="modes">
+      <div class="section-heading"><div><div class="eyebrow">ELIGE CÓMO MEJORAR</div><h2>MODOS DE <span class="red">JUEGO</span></h2></div><span class="section-index">02 / MODES</span></div>
+      <div class="mode-grid">
+        <article class="mode-card mode-feature"><div class="mode-number">01</div><div class="mode-art art-cross">＋</div><div><span class="mode-type">AIM TRAINING</span><h3>DEATHMATCH</h3><p>FFA, pistol, headshot only y AWP.</p><a href="#servers">VER SERVIDORES ↗</a></div></article>
+        <article class="mode-card"><div class="mode-number">02</div><div class="mode-art art-retake">◆</div><span class="mode-type">TACTICAL</span><h3>RETAKES</h3><p>Practica entradas, utilidad y defensa de bomba.</p><a href="#servers">VER SERVIDORES ↗</a></article>
+        <article class="mode-card"><div class="mode-number">03</div><div class="mode-art art-duel">1V1</div><span class="mode-type">DUELS</span><h3>ARENAS 1V1 / 2V2</h3><p>Duelo directo y progresión competitiva.</p><a href="#servers">VER SERVIDORES ↗</a></article>
+        <article class="mode-card"><div class="mode-number">04</div><div class="mode-art art-surf">〰</div><span class="mode-type">MOVEMENT</span><h3>SURF & KZ</h3><p>Velocidad, control aéreo y récords.</p><a href="#servers">VER SERVIDORES ↗</a></article>
+        <article class="mode-card"><div class="mode-number">05</div><div class="mode-art art-fun">✳</div><span class="mode-type">COMMUNITY</span><h3>FUN MODES</h3><p>One in the Chamber, Vampire, Jetpack y más.</p><a href="#servers">VER SERVIDORES ↗</a></article>
+        <article class="mode-card"><div class="mode-number">06</div><div class="mode-art art-br">BR</div><span class="mode-type">SEASONAL</span><h3>BATTLE ROYALE</h3><p>Un modo experimental con temporadas y clasificación.</p><a href="#servers">VER SERVIDORES ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section lobby-section" id="lobbies">
+      <div class="lobby-copy"><div class="eyebrow">JUEGA CON TU EQUIPO</div><h2>CREA TU <span class="red">LOBBY</span></h2><p>Prepara una sala privada para entrenar, organizar duelos o jugar con amigos. La creación real de partidas se activará al conectar el backend y los servidores.</p><ul><li>Formatos 1v1, 2v2 y 5v5</li><li>Mapas y reglas configurables</li><li>Acceso privado mediante código</li></ul></div>
+      <form class="lobby-panel" id="lobbyForm">
+        <div class="panel-top"><b>NUEVA PARTIDA</b><span class="panel-status">PREVIEW</span></div>
+        <label>FORMATO<select id="lobbyFormat"><option>5v5</option><option>2v2</option><option>1v1</option><option>Retakes</option><option>Deathmatch</option></select></label>
+        <label>MAPA<select><option>de_mirage</option><option>de_dust2</option><option>de_ancient</option><option>de_inferno</option><option>de_nuke</option></select></label>
+        <label>PRIVACIDAD<select><option>Privada — con código</option><option>Pública</option></select></label>
+        <button class="btn btn-primary btn-full" type="submit">PREPARAR LOBBY ↗</button>
+        <p class="form-feedback" id="lobbyFeedback">La sala todavía no se crea en un servidor real.</p>
+      </form>
+    </section>
+
+    <section class="section-wrap section" id="rewards">
+      <div class="section-heading"><div><div class="eyebrow">JUEGA Y PROGRESA</div><h2>MISIONES & <span class="red">RECOMPENSAS</span></h2></div><span class="section-index">03 / REWARDS</span></div>
+      <div class="reward-grid">
+        <article class="reward-card mission-card"><div class="reward-top"><span class="mode-type">DESAFÍOS DE HOY</span><span class="coin">◈  +100</span></div><h3>CALENTAMIENTO</h3><p>Completa una sesión de entrenamiento.</p><div class="progress"><span style="width:0%"></span></div><small>0 / 1 sesiones · Progreso de demostración</small></article>
+        <article class="reward-card mission-card"><div class="reward-top"><span class="mode-type">DESAFÍO SEMANAL</span><span class="coin">◈  +350</span></div><h3>JUEGA EN EQUIPO</h3><p>Participa en partidas con amigos.</p><div class="progress"><span style="width:0%"></span></div><small>0 / 5 partidas · Progreso de demostración</small></article>
+        <article class="reward-card store-card"><div class="store-symbol">◈</div><span class="mode-type">HUB STORE</span><h3>TIENDA DE RECOMPENSAS</h3><p>Consulta objetos y recompensas disponibles. Los intercambios de Steam no están habilitados.</p><a href="#profile">EXPLORAR TIENDA ↗</a></article>
+      </div>
+      <div class="notice"><b>Transparencia:</b> las monedas y recompensas de esta maqueta no tienen valor real. No se realizan compras, apuestas, subastas ni entregas de skins.</div>
+    </section>
+
+    <section class="section-wrap section" id="leaderboard">
+      <div class="section-heading"><div><div class="eyebrow">LOS MEJORES DE LA COMUNIDAD</div><h2>TOP <span class="red">PLAYERS</span></h2></div><span class="section-index">04 / RANKING</span></div>
+      <div class="leaderboard">
+        <div class="leader-head"><span>#</span><span>JUGADOR</span><span>RATING</span><span>VICTORIAS</span><span>ESTADO</span></div>
+        <div class="leader-empty">El ranking aparecerá cuando existan cuentas y estadísticas verificadas.</div>
+      </div>
+    </section>
+
+    <section class="section-wrap profile-section" id="profile">
+      <div><div class="eyebrow">TU IDENTIDAD COMPETITIVA</div><h2>UN PERFIL.<br><span class="red">TODO TU CS2.</span></h2><p>Vincula Steam para consultar tu perfil público y guardar tus estadísticas de DRIUK HUB.</p></div>
+      <button class="btn btn-primary" id="steamLogin2">VINCULAR STEAM ↗</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">D</span><span>DRIUK<span class="red">HUB</span><small>CS2 COMMUNITY</small></span></a>
+    <p>Proyecto comunitario independiente. No afiliado ni respaldado por Valve o Counter-Strike.</p>
+    <div><a href="#home">INICIO</a><a href="#servers">SERVIDORES</a><a href="#rewards">RECOMPENSAS</a></div>
+    <small>© <span id="year"></span> DRIUK HUB · PROTOTIPO</small>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
